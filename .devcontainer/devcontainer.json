@@ -1,0 +1,15 @@
+{
+	"name": "publish-snapshot",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:24-trixie",
+	"postCreateCommand": "ln -s /workspaces/${localWorkspaceFolderBasename}/test/.npmrc ~/",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"biomejs.biome",
+				"esbenp.prettier-vscode",
+				"docker.docker",
+				"github.vscode-github-actions"
+			]
+		}
+	}
+}
