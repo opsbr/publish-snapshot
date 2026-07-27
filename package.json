@@ -34,7 +34,7 @@
 		"@types/semver": "^7.7.1",
 		"lefthook": "^2.0.9",
 		"prettier": "3.7.4",
-		"verdaccio": "^6.2.4"
+		"verdaccio": "^6.9.0"
 	},
 	"bundleDependencies": [
 		"jsonc-parser",
